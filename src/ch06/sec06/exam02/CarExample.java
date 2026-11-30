@@ -14,5 +14,7 @@ public class CarExample
         System.out.println("현재속도: " + myCar.speed);
 
         // Car 객체의 필드값 변경
+        myCar.speed = 60;
+        System.out.println("수정된 속도: " + myCar.speed);
     }
 }
