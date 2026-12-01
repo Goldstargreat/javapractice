@@ -4,7 +4,7 @@ public class CalculatorExample
 {
     public static void main(String[] args)
     {
-        // Caculator 객체 생성
+        // Calculator 객체 생성
         Calculator myCalc = new Calculator();
 
         // 리턴값이 없는 powerOn() 메서드 호출
